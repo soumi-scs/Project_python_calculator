@@ -36,7 +36,7 @@ the user's choice.
 3. Run the following command:
 
 ```bash
-python menu_driven_calculator.py
+calculator.py
 ```
 
 ## Author
